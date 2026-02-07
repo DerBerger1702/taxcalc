@@ -1,0 +1,11 @@
+Task 1:
+
+PS C:\Users\thoma\OneDrive\Desktop\IBM_AI_developer\taxcalc> npx jasmine
+Randomized with seed 17938
+Started
+.......
+
+
+7 specs, 0 failures
+Finished in 0.007 seconds
+Randomized with seed 17938 (jasmine --random=true --seed=17938)
